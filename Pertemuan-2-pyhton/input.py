@@ -1,0 +1,11 @@
+print("=+=+= DATA DIRI MAHASISWA =+=+=")
+nim = input("Masukkan NIM: ")
+nama = input("Masukkan nama: ")
+jurusan = input("Jurusan: ")
+alamat = input("Alamat: ")
+
+print("\n=+=+= HASIL INPUT DATA DIRI MAHASISWA =+=+=")
+print("NIM:" + str(nim))
+print("Nama:" + str(nama))
+print("Jurusan:" + str(jurusan))
+print("Alamat:" + str(alamat))
